@@ -34,3 +34,5 @@ Technology logos are loaded from Devicon CDN and require an internet connection.
 
 
 V5 additions: monumental 3D atrium columns, multi-ring portal, royal queen and rook chess pieces, canvas-textured playing-card fan, astrolabe, hourglass, chessboard floor, neural constellation, keyboard shortcuts (E = energy pulse, O = orbit toggle), and a custom-styled functional mailto contact form.
+
+My portfolio is hosted
